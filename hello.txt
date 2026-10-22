@@ -1,1 +1,3 @@
 Hello from DGX Spark!
+Gitの練習をしています。
+今日は2日目です。
